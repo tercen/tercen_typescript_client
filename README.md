@@ -5,7 +5,7 @@ TypeScript client library for the [Tercen](https://www.tercen.com) platform API.
 ## Installation
 
 ```bash
-npm install @tercen/tercen-client
+npm install github:tercen/tercen_typescript_client
 ```
 
 Requires Node.js >= 18.
